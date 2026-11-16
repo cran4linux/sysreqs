@@ -26,6 +26,7 @@ altmeta,,,TRUE,JAGSx.y (http://mcmc-jags.sourceforge.net)
 AMAPVox,,java-bin,TRUE,
 animation,,tex-latex ffmpeg-bin,TRUE,ImageMagick (http://imagemagick.org) orGraphicsMagick (http://www.graphicsmagick.org) or LyX(http://www.lyx.org) for saveGIF(); (PDF)LaTeX for saveLatex();SWF Tools (http://swftools.org) for saveSWF(); FFmpeg(http://ffmpeg.org) or avconv (https://libav.org/avconv.html)for saveVideo()
 animl,,,FALSE,"Python, animl-py"
+annsearchR,,,FALSE,"Cargo (Rust's package manager), rustc, xz"
 anotherSAS7bdat,,,FALSE,"POSIX threads, iconv"
 anticlust,,,TRUE,Rendering the vignette requires pandoc(<https://pandoc.org/>).
 apache.sedona,,,TRUE,'Apache Spark'x
@@ -193,6 +194,7 @@ CohortMethod,,,FALSE,Java
 coinclp,,,FALSE,"COIN-OR Clp with development headers, anda  compiler. Debian/Ubuntu: coinor-libclp-dev, Fedora:coin-or-Clp-devel, macOS: brew install clp, Windows: suppliedby Rtoolsor later). CLP_CFLAGS and CLP_LIBS point thebuild at an installation elsewhere."
 colorizer,,,TRUE,ImageMagick++: ImageMagick-c++-devel (rpm) orlibmagick++-dev (deb)
 Colossus,,,TRUE,"make,"
+colvR,,,FALSE,"NLopt,"
 COMBO,,,TRUE,JAGS (http://mcmc-jags.sourceforge.net)
 CommonJavaJars,,java-bin,TRUE,Java
 compdb,,,TRUE,Clang
@@ -211,12 +213,13 @@ copula,,,TRUE,pdfcrop (part of TexLive) is required to rebuildthe vignettes.
 cordillera,,,TRUE,
 corehunter,,,TRUE,Java
 coreNLP,,,TRUE,Java; Stanford CoreNLP<http://nlp.stanford.edu/ software/corenlp.shtml>
-corteza,,,FALSE,"On Windows, Rtools45 (Rx) or Rtools44 (R4.4.x) is recommended so the 'bash' shell tool is available;minimal installs fall back to a 'cmd' tool. 'git' is requiredfor the git_status, git_diff, and git_log tools (install Gitfor Windows, or 'pacman -Sy git' from an Rtools shell)."
+corteza,,,TRUE,
 coveffectsplot,,pandoc,TRUE,pandoc with https support
 COveR,gsl,,TRUE,Gnu Scientific Library version
 cpp11bigwig,,,FALSE,"libcurl (optional, for remote file access):libcurl-devel (rpm) or libcurl4-openssl-dev (deb)"
 cpp11qpdf,libjpeg,,TRUE,
 cppcheckR,,cppcheck,TRUE,cppcheck
+cppRouting,,,FALSE,zlib
 cppSim,,,TRUE,Quarto command line tools(https://github.com/quarto-dev/quarto-cli).
 craftgrn,,,FALSE,"Optional Shiny app support on Linux may requirelibuv headers, for example libuv1-dev, or cmake for bundledlibuv builds in transitive dependencies."
 crandep,,,TRUE,pandoc - http://pandoc.org
@@ -266,6 +269,7 @@ devEMF,,,FALSE,fontconfig or zlib (only needed for platforms otherthan modern ma
 devianLM,,,TRUE,"OpenMP (optional, for parallel execution)"
 dialr,,,TRUE,java
 dialrjars,,,TRUE,java
+dicomtk,,,FALSE,CMake
 didintrjl,,,FALSE,"Julia, DiDInt.jl"
 diffeqr,,,TRUE,"Julia, DifferentialEquations.jl,ModelingToolkit.jl"
 DiNAMIC.Duo,,,TRUE,"Python, NumPy Python library"
@@ -299,6 +303,7 @@ dynBiplotGUI,xvfb,,TRUE,gmake
 dynr,gsl,,TRUE,
 eaf,gsl,,TRUE,Gnu Scientific Library
 easyNCDF,,,TRUE,netcdf development libraries
+easypaper,,,FALSE,Quarto command line tool (<https://quarto.org>)
 EBASE,,,TRUE,JAGSx.y (https://mcmc-jags.sourceforge.net)
 ebvcube,,,FALSE,GDAL binaries
 EcoDiet,,,TRUE,JAGS
@@ -353,6 +358,7 @@ fastrda,,,FALSE,OpenMP
 fastText,,,TRUE,
 fcl,cargo,,TRUE,"Cargo (Rust's package manager), rustc"
 FCPS,,pandoc,TRUE,Pandoc
+fCWTr,,,FALSE,"fftw3 library with single-precision support,i.e. libfftw3f (deb: libfftw3-dev, rpm: fftw-devel andfftw-libs-single, brew: fftw, macOS recipe: fftw-s), pkg-config(optional), OpenMP-enabled single-precision fftw3, i.e.libfftw3f_omp (optional), OpenMP (optional)"
 fdars,cargo,,TRUE,
 feather,,,TRUE,
 fect,,,TRUE,
@@ -452,6 +458,7 @@ glpsol,,,FALSE,"GLPK: libglpk-dev (deb), glpk-devel (rpm),glpk (brew)"
 gm,,musescore,TRUE,MuseScore - https://musescore.org/
 gMCP,,,TRUE,Java
 gmp,gmp,,TRUE,gmp
+gmsp,,,FALSE,tar (for archived record metadata)
 gmt,,gmt,TRUE,gmt
 gnn,,,TRUE,TensorFlow (https://www.tensorflow.org/)
 govdown,,,TRUE,pandoc - http://pandoc.org
@@ -471,6 +478,7 @@ gridmicrotex,,,FALSE,"FreeType, pkg-config, FriBidi(optional)"
 grImport,,ghostscript,TRUE,ghostscript
 GroupSeq,xvfb,,TRUE,
 grwat,,,TRUE,pandoc
+gSeg,,,FALSE,C99
 gsl,gsl,,TRUE,Gnu Scientific Library version
 gslnls,gsl,,TRUE,GSL
 gsynth,,,TRUE,
@@ -880,7 +888,7 @@ R2jags,,,TRUE,JAGS (http://mcmc-jags.sourceforge.net)
 R2MLwiN,,,TRUE,"MLwiN, (OpenBUGS, WinBUGS optional)"
 R2OpenBUGS,,openbugs,TRUE,OpenBUGS
 r2pmml,,java-bin,TRUE,Java
-r2sbml,,,FALSE,"cmake, libxml2, libbz2"
+r2sbml,,,FALSE,"cmake, libxml2"
 R2wd,,,TRUE,Windows
 R2WinBUGS,,openbugs,TRUE,OpenBugs for functions bugs() and openbugs() orWinBUGSfor function bugs()
 r5r,,,TRUE,Java JDK
@@ -940,6 +948,7 @@ RcmdrPlugin.TeachingDemos,xvfb,,TRUE,
 RcmdrPlugin.TeachStat,xvfb,,TRUE,
 RcmdrPlugin.temis,xvfb,,TRUE,
 RcmdrPlugin.UCA,xvfb,,TRUE,
+rcodeagent,,,FALSE,"RStudio Desktop (interactive use), web browser,Internet access, operating system credential store, eligibleChatGPT Plus or Pro account (model requests), Cairo support(PDF export), XQuartz (macOS PDF export)"
 Rcplex,,,TRUE,IBM ILOG CPLEX libraries and headers
 RcppAlgos,gmp,,TRUE,gmp
 RcppBigIntAlgos,gmp,,TRUE,gmp
@@ -987,6 +996,7 @@ reprex,,,TRUE,pandoc - https://pandoc.org/
 reproducible,,unrar,FALSE,'unrar' (Linux/macOS) or '7-Zip' (Windows) to workwith '.rar' files.
 reproj,,,TRUE,PROJ
 reservoirnet,,,TRUE,Python
+rester,,,FALSE,"Python, <, 'torch' Python module, 'actipy' Python module"
 restoptr,,,TRUE,
 ReSurv,,,TRUE,
 reticulate,,python3,TRUE,Python
@@ -1050,7 +1060,7 @@ rmdcev,,,FALSE,CmdStan
 RmdConcord,,,TRUE,"pandocwith 'commonmark_x' processing and'sourcepos' extension, needed for 'rmarkdown' formats)."
 rmdfiltr,,,TRUE,pandoc; https://pandoc.org)
 RmecabKo,mecab,,TRUE,
-rMIDAS,,,TRUE,Python
+rMIDAS,,,TRUE,
 rMIDAS2,,,FALSE,Python with the 'midasverse-midas-api'package
 RMOA,,,TRUE,Java
 RMOAjars,,,TRUE,Java
@@ -1149,6 +1159,7 @@ sarsop,,,TRUE,"mallinfo, hence Linux, MacOS or Windows"
 SASmarkdown,,,TRUE,SAS
 sasquatch,,,TRUE,"python, SASPy, java required forIOM access method"
 sbert,,,FALSE,ONNX Runtime
+sbm,,,FALSE,Quarto command line tool(<https://github.com/quarto-dev/quarto-cli>)
 sbrl,gmp gsl,,TRUE,"gmp, gsl"
 scanr,,,FALSE,"Cargo (Rust's package manager), rustc, Quarto CLI"
 sceua,,,FALSE,"Cargo (Rust's package manager), rustc"
@@ -1207,7 +1218,7 @@ SOFIA,,,TRUE,
 soilFlux,,,FALSE,"Python, TensorFlow, Keras"
 soilhypfit,,,TRUE,"gmp, mpfr"
 soilVAE,,,FALSE,Python; TensorFlow; Keras
-sommer,,,FALSE,"METIS graph partitioning library (optional; enablesnested-dissection sparse ordering for large relationshipmatrices, auto-detected at configure time, falls back to AMDordering when absent), NVIDIA CUDA toolkit with cuBLAS andcuSOLVER (optional; enables GPU kernels on Linux throughSOMMER_CUDA_HOME; CUDA libraries are loaded dynamically)"
+sommer,,,FALSE,"METIS graph partitioning library (optional; enablesnested-dissection sparse ordering for large relationshipmatrices, auto-detected at configure time, falls back to AMDordering when absent), NVIDIA GPU toolkit with cuBLAS andcuSOLVER (optional; enables GPU kernels on Linux throughSOMMER_CUDA_HOME; the GPU libraries are loaded dynamically atrun time and are not needed to build the package)"
 soptdmaeA,xvfb,,TRUE,
 sound,,,TRUE,"For playing sounds, a command line system tool forplaying wav-files is required."
 sourcoise,,,TRUE,Quarto command line tools(https://github.com/quarto-dev/quarto-cli).
