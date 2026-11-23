@@ -89,6 +89,7 @@ BayesPostEst,,,TRUE,JAGS (http://mcmc-jags.sourceforge.io)
 bayesQRsurvey,,,TRUE,"BLAS, LAPACK"
 BayesTools,,,FALSE,"JAGS, <(https://mcmc-jags.sourceforge.io/)"
 BayesVarSel,gsl,,TRUE,GNU Scientific Library
+BayGMST,,,FALSE,CmdStan -- see the 'instantiate' and'cmdstanr' packages for installation instructions(https://mc-stan.org/cmdstanr/articles/cmdstanr.html). BayGMSTcannot fit models without a working CmdStan installation;proxy-reduction and forcing-transform utilities do not requireit.
 BayLum,,,TRUE,JAGS(https://mcmc-jags.sourceforge.io/)
 bayprior,,,FALSE,"Quarto CLI, https://quarto.org)"
 bbl,gsl,,TRUE,
@@ -168,6 +169,7 @@ CirceR,,,TRUE,Java
 circuitscaper,,,FALSE,"Julia, Circuitscape.jl, Omniscape.jl"
 cit,gsl,,TRUE,gsl (with development libraries libgsl-dev)
 citestR,,,FALSE,Python with the 'midasverse-citest-api'package
+cito,,,FALSE,"libjpeg, libpng, libtiff (all optional; withoutthem cito falls back to the R image readers, exceptraster_patches(), which requires libtiff)"
 clarabel,cargo,,TRUE,"Cargo (Rust's package manager), rustc,and"
 cld3,protobuf,,TRUE,libprotobuf and protobuf-compiler
 cleanNLP,,,TRUE,Python
@@ -207,7 +209,7 @@ conquestr,,,TRUE,ACER ConQuest
 convertxlsform,,,FALSE,"'LibreOffice' (optional, for PDF output)"
 CoordinateCleaner,,,TRUE,GDAL
 CopernicusDEM,,awscli,TRUE,"awscli: apt install -y awscli (deb), aws-configure:aws configure (deb)"
-CopernicusMarine,,,TRUE,Requires GDALwith BLOSC support See<https://pepijn-devries.github.io/CopernicusMarine/articles/blosc.html>
+CopernicusMarine,,,TRUE,
 copernicusR,,,TRUE,"Python, copernicusmarine Python library"
 copula,,,TRUE,pdfcrop (part of TexLive) is required to rebuildthe vignettes.
 cordillera,,,TRUE,
@@ -237,6 +239,7 @@ cuda.ml,,,FALSE,Native operations require Linux x86_64 with glibc2.28 or newer. 
 cudaverse,,,FALSE,"For GPU execution on Windows or Linux: NVIDIACUDA-capable GPU, NVIDIA driver with CUDA Driver API, NVIDIAcuBLAS, and NVIDIA cuSOLVER"
 curl,curl,,TRUE,libcurl: libcurl-devel (rpm) orlibcurl4-openssl-dev (deb)
 cusna,,,TRUE,
+cvxoptdes,,,FALSE,CMake
 CytOpT,,,TRUE,Python
 DALY,xvfb,,TRUE,"Tcl/Tk, Tktable"
 dasklyr,,,FALSE,"Python with the dask (dataframe, distributed),pandas, and pyarrow packages"
@@ -249,7 +252,7 @@ dataMaid,,,TRUE,"pandoc; https://pandoc.org), git, whoami"
 DataPackageR,,,TRUE,pandoc - https://pandoc.org
 dataprep,,,FALSE,optional OpenMP
 dataReporter,,,TRUE,"pandoc; https://pandoc.org), git, whoami"
-datasusr,,,FALSE,C99
+datasusr,,,FALSE,"Cargo (Rust's package manager), rustc"
 datefixR,cargo,,FALSE,"Cargo (Rust's package manager), rustc, xz"
 datr,,,TRUE,dat
 dawnn,,,FALSE,"Python with TensorFlow, typicallyinstalled in a conda environment and selected via the'tf_conda_env' argument of run_dawnn(). See the packagedocumentation for setup instructions."
@@ -292,7 +295,7 @@ dress.graph,,,TRUE,
 drhur,,,FALSE,Quarto command-line tool (https://quarto.org)
 DRIP,gsl,,TRUE,
 drogonR,,,FALSE,"OpenSSL (optional, for HTTPS)"
-drugsens,,,TRUE,QuPath™or higher
+drugsens,,,FALSE,QuPath
 dti,gsl,,TRUE,gsl
 duckdb,,,TRUE,
 duet,,ffmpeg-bin,TRUE,FFmpeg (https://ffmpeg.org/)
@@ -642,6 +645,7 @@ magickGUI,,,TRUE,ImageMagick
 maGUI,,,TRUE,Tktable
 mailR,,,TRUE,Java
 mallet,,,TRUE,java
+manifoldsR,,,FALSE,"Cargo (Rust's package manager), rustc, xz"
 manipulate,,,TRUE,RStudio - http://www.rstudio.com/products/rstudio/
 manureshed,,,FALSE,"GDAL, GEOS, PROJ"
 MaOEA,,,TRUE,"Pythonx with following modules: PyGMO, NumPy,and cloudpickle"
@@ -703,6 +707,7 @@ mongolite,openssl sasl,,TRUE,"OpenSSL, Cyrus SASL (aka libsasl2)"
 monoreg,gsl,,TRUE,GNU GSL
 morse,,,TRUE,JAGS (seehttps://mcmc-jags.sourceforge.io)
 morseDR,,,FALSE,JAGS
+mossyforest,,,FALSE,"Python with scikit-learn, shap, and numpy"
 motifr,,numpy pandas,TRUE,"Python, numpy, pandas"
 MPCR,,,FALSE,"CMake, BLAS, LAPACK (includingsingle-precision complex routines), optional CUDA"
 MplusTrees,,,TRUE,'Mplus' (<http://www.statmodel.com>)
@@ -874,6 +879,7 @@ qgisprocess,,,TRUE,"'QGIS' latest or long-term release currentlysupported accord
 qio,,,FALSE,zlib
 qpdf,libjpeg,,TRUE,libjpeg
 qqconf,fftw,,TRUE,fftw3
+qspquest,,,FALSE,"Cargo (Rust's package manager;, rustc"
 qtkit,,,TRUE,"Chromium-based browser (e.g., Chrome, Chromium, orBrave)"
 QuantilePeer,,,FALSE,"Requires the OpenMP library for parallel computing.If the OpenMP library is not available, the code is executedsequentially, and a warning is printed."
 quaqcr,,,FALSE,quaqc (https://github.com/bjmt/quaqc)
@@ -1025,7 +1031,7 @@ rinet,,,TRUE,
 rip.opencv,,,FALSE,OpenCVor newer
 rirods,,,TRUE,iRODS C++ HTTP API(<https://github.com/irods/irods_client_http_api>)
 rixpress,,,TRUE,Nix
-rjags,jags,,TRUE,JAGSx.y
+rjags,jags,,FALSE,JAGS
 rJava,java,,TRUE,"Java JDKor higher (for JRI/REngine JDKorhigher),"
 rjd3bench,,,FALSE,Java
 rjd3bridge,,,FALSE,Java
@@ -1140,6 +1146,7 @@ RWeka,,,TRUE,Java
 RWekajars,,,TRUE,Java
 rwig,,,FALSE,"autoconf, CUDA, only for Linux, optional)"
 RWinEdt,,,TRUE,WinEdt
+rxeval,,,FALSE,"Cargo (Rust's package manager), rustc, xz"
 rzig,,,FALSE,"Zigx orx(https://ziglang.org/download/), needed to install packagescreated with rzig"
 rzmq,zeromq,,TRUE,ZeroMQ: libzmq3-dev (deb) or zeromq-devel(rpm)
 s2,cmake openssl abseil,,TRUE,"cmake, OpenSSL, Abseil"
@@ -1152,6 +1159,7 @@ saeHB.spatial,,,TRUE,JAGS (http://mcmc-jags.sourceforge.net)
 saeHB.Spatial.Beta,,,FALSE,JAGS (http://mcmc-jags.sourceforge.net)
 saeHB.twofold,,,TRUE,JAGS (http://mcmc-jags.sourceforge.net)
 saeHB.unit,,,TRUE,JAGS (http://mcmc-jags.sourceforge.net)
+safeconduct,,,FALSE,Google Chrome or another Chromium-based browser(<https://www.google.com/chrome/>).
 salso,cargo,,TRUE,"Cargo (Rust's package manager), rustc"
 sapo,,,TRUE,"GDAL, GEOS, PROJ"
 saros.base,,,TRUE,None.
@@ -1274,7 +1282,9 @@ sudachir,,,TRUE,Python
 summata,,,FALSE,"All optional. A 'LaTeX' distribution providingpdflatex or xelatex, and kpsewhich, for PDF output fromtable2pdf(); pdfcrop for auto-sized PDF output; Ghostscript forthe optional font embedding in forestsave(). Each featurereports the absence of its tool and the remainder of thepackage is unaffected."
 sundialr,,,FALSE,cmake
 SuperGauss,fftw,,TRUE,fftw3
+SurfaceMesh,,,FALSE,"gmp, mpfr, pandoc"
 surveyvoi,jags fftw gmp mpfr,,TRUE,"JAGS (optional), fftw3, gmp, gmpxx, mpfr, autoconf,automake"
+survivalGPU,,,FALSE,"Python with the 'torch', 'numpy','pandas', 'scipy', 'matplotlib', 'beartype' and 'jaxtyping'packages; 'pykeops' (optional, required only for wceGPU(); notavailable natively on Windows but can be used there through theWindows Subsystem for Linux ('WSL'))"
 survSNP,gsl,,TRUE,GNU GSL
 svDialogs,,zenity yad,TRUE,"zenity, yad"
 svglite,libpng,,TRUE,libpng
@@ -1295,7 +1305,7 @@ tantivyr,,,FALSE,"Cargo (Rust's package manager), rustc"
 tapkee,,,TRUE,'tapkee' (http://tapkee.lisitsyn.me/)
 TAQMNGR,,,TRUE,
 targeted,,,TRUE,Quarto command line tools(https://github.com/quarto-dev/quarto-cli).
-tarpolyglot,,,FALSE,"The external language toolchains are optional andeach is only required by its matching targets constructor: aPython installation for tar_target_py(), a Julia installationfor tar_target_jl(), and a Rust toolchain with Cargo fortar_target_rs() (on Windows, the GNU toolchain, to match R'sABI). A pipeline that uses a single language needs only thatlanguage's toolchain, and a pipeline that uses none of theseconstructors needs no external toolchain at all."
+tarpolyglot,,,FALSE,"The external language toolchains are optional andeach is only required by its matching targets constructor: aPython installation for tar_target_py(), a Julia installationfor tar_target_jl(), a Rust toolchain with Cargo fortar_target_rs() (on Windows, the GNU toolchain, to match R'sABI), and a C++ compiler reachable by R (e.g. via Rtools onWindows) for tar_target_cpp(). A pipeline that uses a singlelanguage needs only that language's toolchain."
 taxodist,,,FALSE,internet access for online taxonomy retrieval
 tcltk2,xvfb,,TRUE,"Tcl/Tk, Tktable, optional)"
 TDA,gmp,,TRUE,"gmp,"
@@ -1400,12 +1410,14 @@ VMDecomp,,,TRUE,"libarmadillo: apt-get install -y libarmadillo-dev(deb), libblas
 vmr,,vagrant,TRUE,Vagrant <https://www.vagrantup.com>
 vol2birdR,gsl hdf5 proj,,TRUE,"GSL, HDF5, PROJ"
 vostokR,,,FALSE,OpenMP (optional)
+walkability,,,FALSE,"Cargo (Rust's package manager), rustc"
 warbleR,,,FALSE,"fftw3,  sox, Ghostscript, libsndfile, FLAC(optional)"
 watcher,fswatch,,FALSE,"'libfswatch' (optional, bundled copy compiledotherwise)"
 waysign,cargo,,TRUE,"Cargo (Rust's package manager), rustc, xz"
 webdriver,,,TRUE,PhantomJS (http://phantomjs.org/)
 WebGestaltR,,,FALSE,"Cargo (Rust's package manager), rustc v1.63.0+"
 webp,libwebp,,TRUE,libwebp
+webserver,,,FALSE,"OpenSSL, optional, for TLS)"
 webshot,,imagemagick-bin,TRUE,"PhantomJS for taking screenshots, ImageMagick orGraphicsMagick and OptiPNG for manipulating images."
 websocket,openssl,,TRUE,OpenSSL
 weightederm,,,FALSE,"Python, weightederm Python package"
@@ -1431,6 +1443,7 @@ xml2,libxml2,,TRUE,"libxml2: libxml2-dev (deb), libxml2-devel (rpm)"
 xmlrectr,,,FALSE,"libxml2 development files, pkg-config; on Windowsuse the matching Rtools toolchain"
 xmpdf,,ghostscript exiftool,TRUE,'ghostscript' or 'pdftk' for editing pdf bookmarksand/or documentation info entries. 'exiftool' for editing pdfdocumentation info entries and/or xmp metadata.
 xslt,libxslt,,TRUE,"libxslt: libxslt1-dev (deb), libxslt-devel (rpm)"
+yamaa,,,FALSE,"Cargo (Rust's package manager), rustc(>="
 yaml12,cargo,,FALSE,"Cargo (Rust's package manager), rustc,xz. On Windows ARM64, source installs also require MicrosoftC++ Build Tools with ARM64 components."
 yamlme,,,TRUE,pandoc - http://pandoc.org
 ymd,cargo,,TRUE,"Cargo (Rust's package manager), rustc, xz"
