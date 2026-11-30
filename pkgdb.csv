@@ -80,7 +80,7 @@ bartMachineJARs,,,TRUE,Java
 basifoR,,,FALSE,Microsoft Access driver on Windows for Accessbackends; mdbtools on Unix-like systems
 BayesCACE,,,TRUE,JAGSx.y (http://mcmc-jags.sourceforge.net)
 bayescount,,,TRUE,JAGS (https://mcmc-jags.sourceforge.net)
-BayesForge,,,FALSE,"Python, 'bayesforge' python library."
+BayesForge,,,FALSE,"Python, 'bayesforge' python library(installed by setup_env())."
 BayesGWQS,,,TRUE,JAGS
 BayesianDEB,,,FALSE,CmdStan(https://mc-stan.org/users/interfaces/cmdstan)
 BayesianInference,,,TRUE,"Python, 'BayesInference' python library."
@@ -156,6 +156,7 @@ causact,,,TRUE,Python and numpyro are needed for Bayesianinference computations;
 caviarpd,cargo,,TRUE,"Cargo (Rust's package manager), rustc"
 CBSr,,,TRUE,Java
 cdtmbnma,,,FALSE,A working Stan backend through cmdstanr/CmdStan orrstan.
+ceres,,,FALSE,"cmake,"
 cgvR,,,FALSE,"C17,   pkg-config, libvulkan-dev(Linux) or LunarG 'Vulkan' 'SDK' (Windows, macOS), libglfw3-dev(Linux) or glfw via Homebrew (macOS), ffmpeg (optional, forcgv_record_*). Optional configure flags: --with-vulkan /--without-vulkan, --with-simd for SSE4.1 + PCLMUL fpng."
 charr,,,FALSE,ICU4Cor(optional;bundled otherwise)
 chicane,,,TRUE,bedtools
@@ -205,6 +206,7 @@ concaveman,,,TRUE,"GDAL, GEOS, PROJ.4"
 condor,,,TRUE,htcondor
 conflibertR,,,FALSE,"Python; the Python modules 'torch','transformers', 'accelerate', 'peft', 'scikit-learn'and 'numpy', installable via conflibert_install()"
 CoNI,,python3,TRUE,python3
+connectivity,,,FALSE,"Cargo (Rust's package manager), rustc, xz"
 conquestr,,,TRUE,ACER ConQuest
 convertxlsform,,,FALSE,"'LibreOffice' (optional, for PDF output)"
 CoordinateCleaner,,,TRUE,GDAL
@@ -215,7 +217,7 @@ copula,,,TRUE,pdfcrop (part of TexLive) is required to rebuildthe vignettes.
 cordillera,,,TRUE,
 corehunter,,,TRUE,Java
 coreNLP,,,TRUE,Java; Stanford CoreNLP<http://nlp.stanford.edu/ software/corenlp.shtml>
-corteza,,,TRUE,
+corteza,,,FALSE,"On Windows, Rtools45 (Rx) or Rtools44 (R4.4.x) is recommended so the 'bash' shell tool is available;minimal installs fall back to a 'cmd' tool. 'git' is requiredfor the git_status, git_diff, and git_log tools (install Gitfor Windows, or 'pacman -Sy git' from an Rtools shell)."
 coveffectsplot,,pandoc,TRUE,pandoc with https support
 COveR,gsl,,TRUE,Gnu Scientific Library version
 cpp11bigwig,,,FALSE,"libcurl (optional, for remote file access):libcurl-devel (rpm) or libcurl4-openssl-dev (deb)"
@@ -272,6 +274,7 @@ devEMF,,,FALSE,fontconfig or zlib (only needed for platforms otherthan modern ma
 devianLM,,,TRUE,"OpenMP (optional, for parallel execution)"
 dialr,,,TRUE,java
 dialrjars,,,TRUE,java
+dicomr,,,FALSE,"libjpeg (deb: libjpeg-dev, rpm:libjpeg-turbo-devel, brew: jpeg-turbo), zlib (deb: zlib1g-dev,rpm: zlib-devel)"
 dicomtk,,,FALSE,CMake
 didintrjl,,,FALSE,"Julia, DiDInt.jl"
 diffeqr,,,TRUE,"Julia, DifferentialEquations.jl,ModelingToolkit.jl"
@@ -608,6 +611,7 @@ learnr,,,TRUE,pandoc - http://pandoc.org
 learnr2,,,FALSE,Quarto command line tool(https://github.com/quarto-dev/quarto-cli).
 ledger,,ledger hledger,FALSE,"ledger, hledger, beanquery orrustledger"
 leidenAlg,libxml2 glpk,,TRUE,"(optional), libxml2 (optional), glpk, optional)"
+letsR,,,FALSE,GEOS for lets.range()
 libdeflate,cmake,,TRUE,CMake
 libimath,cmake,,TRUE,cmake
 libipldr,,,FALSE,"Cargo (Rust's package manager), rustc"
@@ -721,6 +725,7 @@ multichainr,,,FALSE,MultiChain<https://www.multichain.com/download-install/>
 multinet,,,TRUE,
 mutossGUI,,,TRUE,Java
 mvalpha,,,FALSE,OpenMP
+mvgam,,,FALSE,"Stanfor simplex multi-response families`diri()`, `multi()`, `categ()`;otherwise). Installvia `cmdstanr::install_cmdstan()` or rstan from`https://mc-stan.org/r-packages/`."
 mvst,gsl,,TRUE,GNU Scientific Library
 mwa,,,TRUE,Java
 mwcsr,,java-bin,FALSE,Java
@@ -792,6 +797,7 @@ otelsdk,cmake protobuf curl,,TRUE,"cmake, protobuf-compiler, libprotobuf, libcur
 pagedown,,,TRUE,Pandoc
 pairwiseLLM,,,FALSE,CmdStan and a  toolchain (optional; neededonly for Bayesian and adaptive modeling)
 pak,curl,,TRUE,
+pamflow,,,FALSE,"FFmpeg (audio conversion, filtering and clips); uv(creates the optional Python environment for 'BirdNET')"
 pander,,pandoc,TRUE,pandoc (https://johnmacfarlane.net/pandoc) forexporting markdown files to other formats.
 pandocfilters,,pandoc,TRUE,pandoc
 papaja,,,TRUE,"Rendering the document template requires pandoc; https://pandoc.org) and for PDFs a TeX distribution, suchas TinyTeX; https://yihui.org/tinytex/)"
@@ -856,6 +862,7 @@ ProcData,,,TRUE,"Python, Keras, TensorFlow"
 proffer,,graphviz pprof,TRUE,pprof (https://github.com/google/pprof)
 PROJ,proj,,TRUE,PROJ
 proj4,proj sqlite,,TRUE,projor higher (https://proj.org/)
+ProjectionBasedClustering,,,FALSE,Python with umap-learn for optionaldensMAP projections
 prolific.api,,,TRUE,curl (https://curl.se/)
 protolite,protobuf,,TRUE,libprotobuf and protobuf-compiler
 protr,,,TRUE,ncbi-blast+ (see<https://blast.ncbi.nlm.nih.gov/doc/blast-help/downloadblastdata.html>)
@@ -864,6 +871,7 @@ prqlr,cargo,,TRUE,"Cargo (Rust's package manager), rustc"
 psbcGroup,gsl,,TRUE,
 psborrow2,,,TRUE,cmdstan
 psychds,,,FALSE,Node.js
+psychdsish,,,FALSE,Quarto command line tools (<https://quarto.org>)for rendering projects and check_unused_dependencies(); Git(<https://git-scm.com>) for the raw data check in validator()(both optional)
 PTXQC,,,TRUE,pandoc (http://pandoc.org) for building Vignettesand output reports as HTML
 publishTC,,,FALSE,Java
 punycoder,,,FALSE,"GNU libidn2 (optional, for native punycode backend)"
@@ -889,8 +897,8 @@ questionr,,xclip,TRUE,xclip (Linux)
 quitefastmst,,,TRUE,OpenMP
 r.blip,,java-bin,TRUE,
 R2admb,,,TRUE,AD Model Builder <http://admb-project.org>
-R2camtrapdp,,,FALSE,Python with the 'frictionless' package(optional; only for validate_frictionless())Config/testthat/edition:
-R2jags,,,TRUE,JAGS (http://mcmc-jags.sourceforge.net)
+R2camtrapdp,,,FALSE,Python with the 'frictionless' package(optional; only for validate_frictionless())
+R2jags,,,FALSE,"JAGS, https://mcmc-jags.sourceforge.io)"
 R2MLwiN,,,TRUE,"MLwiN, (OpenBUGS, WinBUGS optional)"
 R2OpenBUGS,,openbugs,TRUE,OpenBUGS
 r2pmml,,java-bin,TRUE,Java
@@ -957,6 +965,7 @@ RcmdrPlugin.UCA,xvfb,,TRUE,
 rcodeagent,,,FALSE,"RStudio Desktop (interactive use), web browser,Internet access, operating system credential store, eligibleChatGPT Plus or Pro account (model requests), Cairo support(PDF export), XQuartz (macOS PDF export)"
 Rcplex,,,TRUE,IBM ILOG CPLEX libraries and headers
 RcppAlgos,gmp,,TRUE,gmp
+RcppAMGCL,,,FALSE,OpenMP (optional)
 RcppBigIntAlgos,gmp,,TRUE,gmp
 RcppCCTZ,,,TRUE,A-bit POSIX OS such as Linux or OS X with IANAtime zone data in /usr/share/zoneinfo. On Windows the zoneinfoincluded with R is used; and time parsing support is enabledvia a backport of std::get_time from the LLVM libc++ library.
 RcppCWB,bison flex glib2 ncurses,,TRUE,"pcre2, GLib. OnWindows, no prior installations are necessary, as pre-built(i.e. cross-compiled) binaries of required libraries aredownloaded from a GitHub repository(<https://github.com/PolMine/libcl>) during installation. OnmacOS, static libraries of Glib are downloaded(<https://github.com/PolMine/libglib>) if Glib is not present."
@@ -1026,8 +1035,9 @@ RH2,,,TRUE,java runtime
 Rhobots,,,FALSE,Microsoft Visual C++ Redistributable(Windowsonly; required by torch)
 Rhpc,,,FALSE,"R built as a shared or static library, 'MPI'library."
 ridge,gsl,,TRUE,Gnu Scientific Library version
-rim,,maxima,FALSE,"Maxima (https://sourceforge.net/projects/maxima/,tested with versions-, needs to be on PATH"
+rim,,maxima,TRUE,
 rinet,,,TRUE,
+riot,,,FALSE,"Python with the 'dipy' package isoptional; required only for TRX, FIB, and DPY bundle formats."
 rip.opencv,,,FALSE,OpenCVor newer
 rirods,,,TRUE,iRODS C++ HTTP API(<https://github.com/irods/irods_client_http_api>)
 rixpress,,,TRUE,Nix
@@ -1054,7 +1064,7 @@ rkafkajars,,,TRUE,Java JDKor higher
 RKEA,,,TRUE,Java
 RKEAjars,,,TRUE,Java
 rladybugdb,,,TRUE,
-rlas,,,FALSE,"GDAL, GEOS, PROJ, sqlite3,"
+rlas,,,FALSE,"GDAL,"
 Rlibeemd,gsl,,TRUE,GNU GSL
 rlibkriging,cmake,,TRUE,"cmake,"
 RMariaDB,mysql,,TRUE,"libmariadb-client-lgpl-dev or libmariadb-dev orlibmysqlclient-dev, with libssl-dev (deb),mariadb-connector-c-devel or mariadb-devel (rpm),mariadb-connector-c or mysql-connector-c (brew)"
@@ -1255,9 +1265,11 @@ SQLFormatteR,cargo,,TRUE,"Cargo (Rust's package manager), rustc"
 SqlRender,,,TRUE,Java
 ssh,libssh,,TRUE,"libssh(the original, not libssh2)"
 SSHAARP,,gmt ghostscript,TRUE,"GMTor, Ghostscript"
+ssrfr,,,FALSE,libcurl
 sstvars,,,TRUE,"BLAS, LAPACK"
 ssw,,,TRUE,"Python, ssw-py. Detailedinstallation instructions can be found in the README file."
 StanHeaders,,,TRUE,pandoc
+stanSPsurv,,,FALSE,CmdStan(https://mc-stan.org/users/interfaces/cmdstan)
 stanza,,,TRUE,"R, Python, stanza"
 staplr,,,TRUE,Java
 startR,,,TRUE,cdo ecFlow
@@ -1285,6 +1297,7 @@ SuperGauss,fftw,,TRUE,fftw3
 SurfaceMesh,,,FALSE,"gmp, mpfr, pandoc"
 surveyvoi,jags fftw gmp mpfr,,TRUE,"JAGS (optional), fftw3, gmp, gmpxx, mpfr, autoconf,automake"
 survivalGPU,,,FALSE,"Python with the 'torch', 'numpy','pandas', 'scipy', 'matplotlib', 'beartype' and 'jaxtyping'packages; 'pykeops' (optional, required only for wceGPU(); notavailable natively on Windows but can be used there through theWindows Subsystem for Linux ('WSL'))"
+survlearning,,,FALSE,OpenMP (optional)
 survSNP,gsl,,TRUE,GNU GSL
 svDialogs,,zenity yad,TRUE,"zenity, yad"
 svglite,libpng,,TRUE,libpng
@@ -1325,7 +1338,7 @@ texPreview,,tex-standalone,TRUE,
 texreg,,pandoc,TRUE,"pandoc suggested for using wordregfunction; LaTeX packages tikz, booktabs, dcolumn, rotating,thumbpdf, longtable, paralist for the vignette"
 text,,,TRUE,Python
 TextAnalysisR,,,FALSE,Python with spaCy forlemmatization and sentence-transformers for embeddings(optional)
-textrecipes,,,TRUE,""""""
+textrecipes,,,TRUE,
 textshaping,freetype harfbuzz fribidi,,TRUE,"freetype2, harfbuzz, fribidi"
 textTinyR,,,TRUE,libarmadillo: apt-get install -y libarmadillo-dev(deb)
 tfaddons,,,TRUE,
@@ -1354,6 +1367,7 @@ tkrplot,,,TRUE,Windows or X11
 tkRplotR,xvfb,,TRUE,Tcl/Tk
 TMB,,g++,TRUE,
 tok,cargo,,FALSE,"Cargo (Rust's package manager), rustc"
+tokr,,,FALSE,"Cargo (Rust's package manager), rustc"
 tomledit,cargo,,TRUE,"Cargo (Rust's package manager), rustc"
 TooManyCellsR,,,TRUE,'TooManyCells'(https://github.com/GregorySchwartz/too-many-cells)
 topicmodels,gsl,,TRUE,GNU Scientific Library version
