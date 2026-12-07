@@ -45,6 +45,7 @@ argparse,,python3,TRUE,python
 arity,,,FALSE,"Cargo (Rust's package manager), rustc"
 arrangements,gmp,,TRUE,gmp
 arrow,arrow curl openssl,,FALSE,"for AWS S3 support on Linux, libcurl andopenssl, and libxml2 for Azure (optional); cmake(build-time only, and only for full source build)"
+arrowheadr,,,FALSE,Quarto command line tools(<https://github.com/quarto-dev/quarto-cli>)
 artma,jags,,TRUE,
 arulesCBA,,java-bin,TRUE,Java
 arulesNBMiner,,java-bin,TRUE,Java
@@ -87,7 +88,7 @@ BayesianInference,,,TRUE,"Python, 'BayesInference' python library."
 bayesplot,,pandoc,FALSE,pandoc
 BayesPostEst,,,TRUE,JAGS (http://mcmc-jags.sourceforge.io)
 bayesQRsurvey,,,TRUE,"BLAS, LAPACK"
-BayesTools,,,FALSE,"JAGS, <(https://mcmc-jags.sourceforge.io/)"
+BayesTools,,,FALSE,JAGS (https://mcmc-jags.sourceforge.io/)
 BayesVarSel,gsl,,TRUE,GNU Scientific Library
 BayGMST,,,FALSE,CmdStan -- see the 'instantiate' and'cmdstanr' packages for installation instructions(https://mc-stan.org/cmdstanr/articles/cmdstanr.html). BayGMSTcannot fit models without a working CmdStan installation;proxy-reduction and forcing-transform utilities do not requireit.
 BayLum,,,TRUE,JAGS(https://mcmc-jags.sourceforge.io/)
@@ -211,7 +212,7 @@ conquestr,,,TRUE,ACER ConQuest
 convertxlsform,,,FALSE,"'LibreOffice' (optional, for PDF output)"
 CoordinateCleaner,,,TRUE,GDAL
 CopernicusDEM,,awscli,TRUE,"awscli: apt install -y awscli (deb), aws-configure:aws configure (deb)"
-CopernicusMarine,,,TRUE,
+CopernicusMarine,,,FALSE,Requires GDALwith BLOSC support See<https://pepijn-devries.github.io/CopernicusMarine/articles/blosc.html>
 copernicusR,,,TRUE,"Python, copernicusmarine Python library"
 copula,,,TRUE,pdfcrop (part of TexLive) is required to rebuildthe vignettes.
 cordillera,,,TRUE,
@@ -299,6 +300,7 @@ drhur,,,FALSE,Quarto command-line tool (https://quarto.org)
 DRIP,gsl,,TRUE,
 drogonR,,,FALSE,"OpenSSL (optional, for HTTPS)"
 drugsens,,,FALSE,QuPath
+dscoreMSM,,,FALSE,JAGS (https://mcmc-jags.sourceforge.io)
 dti,gsl,,TRUE,gsl
 duckdb,,,TRUE,
 duet,,ffmpeg-bin,TRUE,FFmpeg (https://ffmpeg.org/)
@@ -480,7 +482,7 @@ greta.gp,,,FALSE,Python with header files and sharedlibrary; TensorFlowv2.0.0; h
 gretlR,,gretl,TRUE,gretl
 gridDebug,,,TRUE,graphviz
 gridGraphviz,,graphviz,TRUE,graphviz
-gridmicrotex,,,FALSE,"FreeType, pkg-config, FriBidi(optional)"
+gridmicrotex,,,FALSE,"FreeType, HarfBuzz, pkg-config,FriBidi"
 grImport,,ghostscript,TRUE,ghostscript
 GroupSeq,xvfb,,TRUE,
 grwat,,,TRUE,pandoc
@@ -535,6 +537,7 @@ idm,,,TRUE,ImageMagick (http://imagemagick.org) orGraphicsMagick (http://www.gra
 ieeeround,,,TRUE,A C library with the fesetround/fegetroundfunctions.
 igate,,,TRUE,
 igraph,libxml2 glpk,,TRUE,"libxml2 (optional), glpk, optional)"
+iheiddown,,,FALSE,"Pandoc, Quarto for the Quartotemplates, and XeLaTeX for the PDF formats"
 ijtiff,fftw libtiff libjpeg libwebp,,TRUE,"fftw3, libtiff, libbz2, libdeflate, libjpeg,liblzma, libwebp, libzstd, X11, zlib"
 image.CannyEdges,libpng fftw,,TRUE,"libpng, fftw3"
 imager,fftw libtiff,,TRUE,"fftw3, libtiff, X11"
@@ -824,6 +827,7 @@ pedprobr,,,TRUE,MERLIN (https://csg.sph.umich.edu/abecasis/merlin/)for calculati
 PenCoxFrail,,,TRUE,
 pensar,,,FALSE,"pandoc (for vault_export()), git (forvault_commit())"
 PEPBVS,gsl,,TRUE,GNU GSL
+Petersen,,,FALSE,JAGS
 pexm,jags,,TRUE,
 pharmr,,,TRUE,Python
 phase1PRMD,,,TRUE,JAGS (http://mcmc-jags.sourceforge.net)
@@ -1088,8 +1092,8 @@ RMySQL,mysql,,TRUE,"libmariadb-client-dev | libmariadb-client-lgpl-dev| libmysql
 rnetcarto,gsl,,TRUE,GNU GSL
 RNetCDF,netcdf udunits,,TRUE,"netcdf, udunits-2"
 RNetLogo,,,TRUE,"Java, NetLogo"
-RoBMA,jags,,FALSE,"JAGS, <(https://mcmc-jags.sourceforge.io/)"
-RoBSA,jags,,TRUE,JAGS(https://mcmc-jags.sourceforge.io/)
+RoBMA,jags,,FALSE,JAGS (https://mcmc-jags.sourceforge.io/)
+RoBSA,jags,,FALSE,JAGS (https://mcmc-jags.sourceforge.io/)
 robscale,,,TRUE,
 RODBC,odbc,,TRUE,An ODBC3 driver manager and drivers.
 rodeo,,,TRUE,The tools to run 'R CMD SHLIB' on 'Fortran' code.The used 'Fortran' compiler must support pointer initializationwhich is a feature of thestandard.
@@ -1258,6 +1262,7 @@ speakeasyR,,,TRUE,arpack (optional)
 specklestar,fftw,,TRUE,
 specmine,,,FALSE,"Python, Python module 'nmrglue'"
 spherepc,,,TRUE,XQuartz (on MacOS)
+spice,,,FALSE,"Cargo (Rust's package manager), rustc"
 spongecake,,ffmpeg-bin,TRUE,FFmpeg (http://ffmpeg.org)
 spopt,,,FALSE,"Cargo (Rust's package manager), rustc"
 sportyR,,,TRUE,"pandoc, pandoc-citeproc"
@@ -1296,6 +1301,7 @@ sundialr,,,FALSE,cmake
 SuperGauss,fftw,,TRUE,fftw3
 SurfaceMesh,,,FALSE,"gmp, mpfr, pandoc"
 surveyvoi,jags fftw gmp mpfr,,TRUE,"JAGS (optional), fftw3, gmp, gmpxx, mpfr, autoconf,automake"
+SurviMChd,,,FALSE,JAGS (https://mcmc-jags.sourceforge.io)
 survivalGPU,,,FALSE,"Python with the 'torch', 'numpy','pandas', 'scipy', 'matplotlib', 'beartype' and 'jaxtyping'packages; 'pykeops' (optional, required only for wceGPU(); notavailable natively on Windows but can be used there through theWindows Subsystem for Linux ('WSL'))"
 survlearning,,,FALSE,OpenMP (optional)
 survSNP,gsl,,TRUE,GNU GSL
@@ -1397,7 +1403,7 @@ unmconf,,,TRUE,JAGS(http://mcmc-jags.sourceforge.net)
 Uno,,,FALSE,"CMake,"
 unsum,cargo,,TRUE,"Cargo (Rust's package manager), rustc"
 untb,,pari,TRUE,PARI/GP[strongly recommended forlogkda()]
-uqsa,,,TRUE,
+uqsa,,,FALSE,GSL
 URooTab,,,TRUE,EViews
 uSDT,,,FALSE,compiler (for Bayesian model compilation)
 ustats,,,FALSE,"Python; Python packages: u-stats, numpy,torch (installed automatically on first use, or viasetup_ustats())"
@@ -1405,6 +1411,7 @@ uuidx,,,TRUE,
 V8,v8,,TRUE,"On Linux you can build against libv8-dev (Debian)or v8-devel (Fedora). We also provide static libv8 binaries formost platforms, see the README for details."
 valection,,,TRUE,
 vapour,gdal proj sqlite,,TRUE,"libgdal-dev, GDAL, PROJ"
+variplex,,,FALSE,"GANAK (optional, forvp_generate(representativenessTRUE))"
 varitas,,perl bwa,TRUE,"perl, bedtools, bwa"
 varPro,,,TRUE,OpenMP
 vaultr,,,TRUE,vault
@@ -1423,6 +1430,7 @@ vitae,,,TRUE,pandoc - http://pandoc.org
 VMDecomp,,,TRUE,"libarmadillo: apt-get install -y libarmadillo-dev(deb), libblas: apt-get install -y libblas-dev (deb),liblapack: apt-get install -y liblapack-dev (deb),libarpack++2: apt-get install -y libarpack++2-dev (deb),: apt-get install -y  (deb)"
 vmr,,vagrant,TRUE,Vagrant <https://www.vagrantup.com>
 vol2birdR,gsl hdf5 proj,,TRUE,"GSL, HDF5, PROJ"
+volumr,,,FALSE,zlib
 vostokR,,,FALSE,OpenMP (optional)
 walkability,,,FALSE,"Cargo (Rust's package manager), rustc"
 warbleR,,,FALSE,"fftw3,  sox, Ghostscript, libsndfile, FLAC(optional)"
@@ -1468,3 +1476,4 @@ zot,,,TRUE,
 zstd,,,FALSE,"libzstd: libzstd-dev (deb),libzstd-devel (rpm), zstd (brew). If not found, the bundledcopy is used."
 zucrypt,,,FALSE,"A C99 compiler. No system cryptographic library isused, no CMake, Python or Perl is required, and nothing isdownloaded or generated during installation: the backend isbuilt from vendored sources, with an explicit object list inportable make."
 zuexact,,,FALSE,C99
+zuhttp,,,FALSE,"zlib; and each platform's own TLS stack, which./configure selects: Schannel on Windows and Network.frameworkon macOS, both part of the operating system, and OpenSSLon other Unix. No certificate bundle is shipped: thesystem trust store is used everywhere."
